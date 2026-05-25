@@ -1,0 +1,4 @@
+Agent ID,Step Number,Position X,Position Y,Distance Traveled Segment,Total Distance To Here
+A3,0,95.0,30.0,0.0,0.0
+A3,1,100.0,25.0,7.07,7.07
+A3,2,105.0,20.0,7.07,14.14
